@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "ime": "Magdalena",
+        "prezime": "Rukavina",
+        "jmbag": "4765902356",
+        "godinaStudija": 3,
+        "prosjek": 4.2,
+        "smjer_id": 1
+    },
+    {
+        "id": 2,
+        "ime": "Ivan",
+        "prezime": "Ivi\u0107",
+        "jmbag": "7892346712",
+        "godinaStudija": 3,
+        "prosjek": 3.2,
+        "smjer_id": 3
+    },
+    {
+        "id": 3,
+        "ime": "Andrija",
+        "prezime": "\u0160imi\u0107",
+        "jmbag": "2341685089",
+        "godinaStudija": 1,
+        "prosjek": 2,
+        "smjer_id": 2
+    },
+    {
+        "id": 4,
+        "ime": "Magdalena",
+        "prezime": "Juki\u0107",
+        "jmbag": "2341685777",
+        "godinaStudija": 1,
+        "prosjek": 2.2,
+        "smjer_id": 1
+    }
+]

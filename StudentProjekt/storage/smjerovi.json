@@ -1,0 +1,33 @@
+[
+    {
+        "id": 1,
+        "naziv": "Kirurgija",
+        "trajanjeGodina": 3,
+        "aktivan": true
+    },
+    {
+        "id": 2,
+        "naziv": "Anatomija",
+        "trajanjeGodina": 4,
+        "aktivan": true
+    },
+    {
+        "id": 3,
+        "naziv": "Biologija",
+        "trajanjeGodina": 4,
+        "aktivan": true
+    },
+    {
+        "id": 4,
+        "naziv": "Latinski",
+        "trajanjeGodina": 2,
+        "aktivan": true
+    },
+    {
+        "id": 5,
+        "naziv": "Engleski",
+        "trajanjeGodina": 1,
+        "aktivan": true
+    }
+    
+]
